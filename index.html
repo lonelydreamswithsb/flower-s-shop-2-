@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#183d32">
+    <meta name="description" content="Ассортимент авторских букетов и цветов. Цветочная мастерская «Повод — это ты» в Аксае.">
+    <title>Повод — это ты | Цветочная мастерская</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#" aria-label="Повод — это ты, на главную">
+                <img class="brand-mark" src="logo.jpg" alt="">
+                <span class="brand-name">Повод — это ты</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+            <nav class="main-nav" aria-label="Основная навигация">
+                <a href="#catalog">Ассортимент</a>
+                <a class="header-location" href="#address">Где нас найти</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <a class="header-contact" href="tel:+79895283018">+7 (989) 528-30-18</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?fit=crop&w=1400&h=760&q=85" alt="Готовый яркий букет из роз и сезонных цветов" fetchpriority="high">
+            </div>
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> Букет дня · ручная сборка</p>
+                <h1 id="hero-title">В самое сердце</h1>
+                <p class="hero-price">6 700 ₽</p>
+                <ul class="hero-details" aria-label="Характеристики букета">
+                    <li>Розы и сезонные цветы</li>
+                    <li>Яркая палитра и натуральная упаковка</li>
+                    <li>Каждый букет собираем вручную в день заказа</li>
+                </ul>
+                <a class="button button-dark" href="#catalog">Выбрать букет <span aria-hidden="true">&gt;</span></a>
+            </div>
+        </section>
+
+        <div class="promise-strip" aria-hidden="true"></div>
+
+        <section class="catalog section-wrap" id="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> Собрали для тебя</p>
+                    <h2>Букеты <em>с настроением</em></h2>
+                </div>
+            </div>
+            <div class="category-list" role="group" aria-label="Фильтр букетов">
+                <button class="category-button is-active" type="button" data-filter="all">Все букеты</button>
+                <button class="category-button" type="button" data-filter="popular">Бестселлеры</button>
+                <button class="category-button" type="button" data-filter="tender">Нежные</button>
+                <button class="category-button" type="button" data-filter="bright">Яркие</button>
+            </div>
+            <div class="product-grid">
+                <article class="product-card" data-category="popular tender">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?fit=crop&w=600&q=75" alt="Букет из нежных розовых цветов" decoding="async">
+                        <span class="product-tag">Бестселлер</span>
+                    </div>
+                    <div class="product-info"><h3>Нежность</h3><strong>4 500 руб.</strong><p>Пионовидные розы, эустома</p></div>
+                </article>
+                <article class="product-card" data-category="popular bright">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?fit=crop&w=600&q=75" alt="Яркий букет из оранжевых цветов" decoding="async">
+                        <span class="product-tag">Хит недели</span>
+                    </div>
+                    <div class="product-info"><h3>Солнечный день</h3><strong>5 200 руб.</strong><p>Розы, ранункулюсы, зелень</p></div>
+                </article>
+                <article class="product-card" data-category="tender">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?fit=crop&w=600&q=75" alt="Авторский букет в пастельных тонах" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>Тихое счастье</h3><strong>3 900 руб.</strong><p>Маттиола, диантусы, розы</p></div>
+                </article>
+                <article class="product-card" data-category="bright">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?fit=crop&w=600&q=75" alt="Большой букет красных и розовых цветов" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>В самое сердце</h3><strong>6 700 руб.</strong><p>Розы, сезонные цветы</p></div>
+                </article>
+                <article class="product-card" data-category="popular tender">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?fit=crop&w=600&q=75" alt="Цветы в цветочной мастерской" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>Пастельный сон</h3><strong>5 100 руб.</strong><p>Розы, сезонные цветы и зелень</p></div>
+                </article>
+                <article class="product-card" data-category="bright">
+                    <div class="product-image">
+                        <img src="https://unsplash.com/photos/4R9GnmeZd4U/download?force=true&w=600" alt="Яркие букеты из сезонных цветов" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>Летний микс</h3><strong>4 800 руб.</strong><p>Герберы, ромашки и зелень</p></div>
+                </article>
+                <article class="product-card" data-category="tender">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?fit=crop&w=600&q=75" alt="Готовый букет из ярких сезонных цветов" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>Розовый комплимент</h3><strong>3 600 руб.</strong><p>Сезонные цветы в нежной гамме</p></div>
+                </article>
+                <article class="product-card" data-category="popular bright">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?fit=crop&w=600&q=75" alt="Букет из красных роз" loading="lazy" decoding="async">
+                    </div>
+                    <div class="product-info"><h3>Алый бархат</h3><strong>5 500 руб.</strong><p>Красные розы, зелень</p></div>
+                </article>
+            </div>
+            <a class="button button-outline catalog-more" href="tel:+79895283018">Помочь с выбором <span aria-hidden="true">&gt;</span></a>
+        </section>
+
+        <section class="store-section" id="address" aria-label="Адрес мастерской">
+            <figure class="store-image">
+                <img src="https://unsplash.com/photos/Qk5ZKKPJ5H8/download?force=true&w=1000" alt="Интерьер цветочной мастерской" loading="lazy" decoding="async">
+            </figure>
+            <div class="store-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> Ждём вас в мастерской</p>
+                <address>Ростовская область, Аксай,<br>улица Речников, 42</address>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <a class="brand footer-brand" href="#" aria-label="Повод — это ты, на главную">
+            <img class="brand-mark" src="logo.jpg" alt="">
+            <span class="brand-name">Повод — это ты</span>
+        </a>
+        <p>Цветочная мастерская</p>
+        <a class="footer-phone" href="tel:+79895283018">+7 (989) 528-30-18</a>
+        <p class="copyright">© 2027 Повод — это ты</p>
+    </footer>
+</body>
+</html>
