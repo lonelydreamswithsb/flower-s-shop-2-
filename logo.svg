@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+ <defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#fff0a1"/>
+ <stop offset=".32" stop-color="#d5b45d"/>
+ <stop offset=".68" stop-color="#9d7a31"/>
+ <stop offset="1" stop-color="#ead68a"/>
+ </linearGradient>
+ <linearGradient id="leafGold" x1="0" y1="1" x2="1" y2="0">
+ <stop offset="0" stop-color="#a98a43"/>
+ <stop offset=".5" stop-color="#e5d28a"/>
+ <stop offset="1" stop-color="#b49148"/>
+ </linearGradient>
+ <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+ <feGaussianBlur stdDeviation=".25"/>
+ </filter>
+ </defs>
+
+ <rect width="800" height="800" fill="#1e4944"/>
+ <rect width="800" height="800" fill="#173b38" opacity=".16"/>
+
+ <!-- circular monogram -->
+ <circle cx="400" cy="400" r="326" fill="none" stroke="url(#gold)" stroke-width="11" filter="url(#soft)"/>
+ <circle cx="400" cy="400" r="314" fill="none" stroke="#a98b42" stroke-width="3" opacity=".9"/>
+ <circle cx="400" cy="400" r="334" fill="none" stroke="#d7c576" stroke-width="2" opacity=".45"/>
+
+ <!-- upper-left botanical sprig -->
+ <g fill="url(#leafGold)" stroke="#d7c978" stroke-width="2.2" stroke-linejoin="round">
+ <path d="M111 337 C154 302 189 270 225 229 C258 191 281 143 295 82" fill="none" stroke="#e1ce7e" stroke-width="5"/>
+ <path d="M222 228 C245 198 249 155 238 120 C226 126 214 158 216 190 C218 207 220 219 222 228Z"/>
+ <path d="M211 236 C174 224 143 204 126 177 C161 176 190 197 211 236Z"/>
+ <path d="M190 247 C162 247 137 258 118 276 C145 281 175 268 190 247Z"/>
+ <path d="M171 270 C137 278 116 299 106 327 C137 323 159 299 171 270Z"/>
+ <path d="M151 292 C133 320 115 343 103 379 C128 365 146 331 151 292Z"/>
+ <path d="M235 205 C238 172 254 150 278 130 C277 162 260 190 235 205Z"/>
+ <path d="M246 180 C274 171 296 148 307 126 C278 126 257 145 246 180Z"/>
+ <path d="M252 153 C269 129 269 105 267 88 C251 103 246 128 252 153Z"/>
+ <path d="M268 137 C292 121 307 99 315 78 C291 84 278 108 268 137Z"/>
+ <path d="M205 259 C230 251 256 255 279 272 C251 278 225 272 205 259Z"/>
+ <path d="M181 278 C204 285 222 300 229 324 C205 316 188 301 181 278Z"/>
+ <path d="M162 308 C139 310 122 322 111 342 C135 341 154 329 162 308Z"/>
+ </g>
+ <g fill="none" stroke="#a7833f" stroke-width="1.5" opacity=".75">
+ <path d="M222 228 C222 189 229 155 238 120"/>
+ <path d="M211 236 C178 209 153 190 126 177"/>
+ <path d="M190 247 C160 260 139 266 118 276"/>
+ <path d="M235 205 C256 186 267 154 278 130"/>
+ <path d="M205 259 C236 267 257 268 279 272"/>
+ </g>
+
+ <!-- small upper accent -->
+ <g fill="#a98943" stroke="#ead78a" stroke-width="2">
+ <path d="M282 91 C296 99 304 111 298 122 C289 119 280 108 282 91Z"/>
+ <path d="M303 153 C321 142 338 145 344 157 C335 168 319 166 303 153Z"/>
+ <path d="M308 115 C321 107 334 108 340 117 C331 124 318 124 308 115Z"/>
+ </g>
+
+ <!-- lower-right botanical sprig -->
+ <g fill="url(#leafGold)" stroke="#d7c978" stroke-width="2.2" stroke-linejoin="round">
+ <path d="M638 716 C646 673 654 640 675 609 C695 579 712 551 725 510" fill="none" stroke="#e1ce7e" stroke-width="5"/>
+ <path d="M637 716 C611 728 587 727 568 715 C589 700 615 700 637 716Z"/>
+ <path d="M660 686 C633 688 615 675 603 656 C631 654 652 666 660 686Z"/>
+ <path d="M677 656 C651 651 634 635 628 614 C652 619 669 634 677 656Z"/>
+ <path d="M690 626 C668 614 657 597 655 578 C677 583 689 605 690 626Z"/>
+ <path d="M701 600 C722 590 736 573 743 552 C720 558 706 578 701 600Z"/>
+ <path d="M713 569 C736 561 751 544 758 522 C735 527 720 546 713 569Z"/>
+ <path d="M689 610 C709 621 729 621 748 610 C730 597 704 598 689 610Z"/>
+ <path d="M671 645 C696 654 711 671 716 691 C692 681 677 664 671 645Z"/>
+ <path d="M653 675 C674 690 683 706 679 727 C657 715 649 694 653 675Z"/>
+ <path d="M612 715 C599 734 580 745 558 747 C565 726 586 713 612 715Z"/>
+ <path d="M585 732 C565 739 551 754 546 773 C565 768 580 752 585 732Z"/>
+ </g>
+ <g fill="none" stroke="#a7833f" stroke-width="1.5" opacity=".75">
+ <path d="M638 716 C623 708 600 708 568 715"/>
+ <path d="M660 686 C638 669 619 662 603 656"/>
+ <path d="M677 656 C653 642 638 626 628 614"/>
+ <path d="M690 626 C680 606 667 590 655 578"/>
+ <path d="M701 600 C721 581 731 566 743 552"/>
+ </g>
+ <g fill="#a98943" stroke="#ead78a" stroke-width="2">
+ <path d="M556 750 C572 750 584 759 586 772 C568 772 558 765 556 750Z"/>
+ <path d="M716 691 C733 689 746 697 748 710 C733 713 720 705 716 691Z"/>
+ </g>
+
+ <!-- title -->
+ <text x="400" y="435" text-anchor="middle"
+ fill="url(#gold)" stroke="#8f7438" stroke-width=".8"
+ paint-order="stroke"
+ font-family="'URW Chancery L','Z003','P052','DejaVu Serif',serif"
+ font-size="82" font-style="italic"
+ letter-spacing="-2">Повод—это ты...</text>
+
+ <!-- subtitle -->
+ <text x="625" y="492" text-anchor="middle"
+ fill="#dfc88a" stroke="#8f7438" stroke-width=".35"
+ paint-order="stroke"
+ font-family="'P052','DejaVu Serif',serif"
+ font-size="27" font-style="italic">Цветочная мастерская</text>
+</svg>
